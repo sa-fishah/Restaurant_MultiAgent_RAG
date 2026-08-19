@@ -1,0 +1,302 @@
+[
+  {
+    "id": "MENU_041",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "Pepperoni Pizza",
+    "keywords": [
+      "pizza",
+      "pepperoni"
+    ],
+    "search_priority": 1,
+    "content": "Pepperoni Pizza is a classic pizza topped with pepperoni and mozzarella. Price: PKR 2190. Ingredients: pepperoni, cheese. Spice level: Mild. Non-vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_042",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "Veggie Pizza",
+    "keywords": [
+      "pizza",
+      "veggie"
+    ],
+    "search_priority": 1,
+    "content": "Veggie Pizza is loaded with fresh vegetables. Price: PKR 1790. Ingredients: capsicum, olive, cheese. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_043",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "Four Cheese Pizza",
+    "keywords": [
+      "pizza",
+      "four"
+    ],
+    "search_priority": 1,
+    "content": "Four Cheese Pizza is made with four premium cheeses. Price: PKR 2290. Ingredients: mozzarella, cheddar, parmesan, feta. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_044",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Beef Bihari Boti",
+    "keywords": [
+      "bbq",
+      "beef"
+    ],
+    "search_priority": 1,
+    "content": "Beef Bihari Boti is marinated beef cubes grilled over charcoal. Price: PKR 1890. Ingredients: beef, spices. Spice level: Medium. Non-vegetarian. Allergens: None identified. Available daily."
+  },
+  {
+    "id": "MENU_045",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Reshmi Kebab",
+    "keywords": [
+      "bbq",
+      "reshmi"
+    ],
+    "search_priority": 1,
+    "content": "Reshmi Kebab is soft chicken kebabs with cream. Price: PKR 1690. Ingredients: chicken, cream. Spice level: Mild. Non-vegetarian. Allergens: dairy. Available daily."
+  },
+  {
+    "id": "MENU_046",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Mutton Karahi",
+    "keywords": [
+      "pakistani",
+      "mutton"
+    ],
+    "search_priority": 1,
+    "content": "Mutton Karahi is traditional mutton karahi. Price: PKR 2490. Ingredients: mutton, tomato. Spice level: Medium. Non-vegetarian. Allergens: None identified. Available daily."
+  },
+  {
+    "id": "MENU_047",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Chicken Handi",
+    "keywords": [
+      "pakistani",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Handi is creamy chicken handi. Price: PKR 1990. Ingredients: chicken, cream. Spice level: Mild. Non-vegetarian. Allergens: dairy. Available daily."
+  },
+  {
+    "id": "MENU_048",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Beef Chili Dry",
+    "keywords": [
+      "chinese",
+      "beef"
+    ],
+    "search_priority": 1,
+    "content": "Beef Chili Dry is spicy beef with peppers. Price: PKR 1490. Ingredients: beef, capsicum. Spice level: Hot. Non-vegetarian. Allergens: None identified. Available daily."
+  },
+  {
+    "id": "MENU_049",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Schezwan Noodles",
+    "keywords": [
+      "chinese",
+      "schezwan"
+    ],
+    "search_priority": 1,
+    "content": "Schezwan Noodles is noodles in spicy schezwan sauce. Price: PKR 1290. Ingredients: noodles, vegetables. Spice level: Hot. Vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_050",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Sweet and Sour Chicken",
+    "keywords": [
+      "chinese",
+      "sweet"
+    ],
+    "search_priority": 1,
+    "content": "Sweet and Sour Chicken is crispy chicken in sweet and sour sauce. Price: PKR 1390. Ingredients: chicken, pineapple. Spice level: Mild. Non-vegetarian. Allergens: None identified. Available daily."
+  },
+  {
+    "id": "MENU_051",
+    "category": "menu",
+    "subcategory": "Seafood",
+    "title": "Grilled Fish",
+    "keywords": [
+      "seafood",
+      "grilled"
+    ],
+    "search_priority": 1,
+    "content": "Grilled Fish is grilled fish fillet with herbs. Price: PKR 2190. Ingredients: fish, herbs. Spice level: Mild. Non-vegetarian. Allergens: fish. Available daily."
+  },
+  {
+    "id": "MENU_052",
+    "category": "menu",
+    "subcategory": "Seafood",
+    "title": "Fish and Chips",
+    "keywords": [
+      "seafood",
+      "fish"
+    ],
+    "search_priority": 1,
+    "content": "Fish and Chips is fried fish served with fries. Price: PKR 1990. Ingredients: fish, potato. Spice level: Mild. Non-vegetarian. Allergens: fish, gluten. Available daily."
+  },
+  {
+    "id": "MENU_053",
+    "category": "menu",
+    "subcategory": "Sandwich",
+    "title": "Club Sandwich",
+    "keywords": [
+      "sandwich",
+      "club"
+    ],
+    "search_priority": 1,
+    "content": "Club Sandwich is triple-layer chicken sandwich. Price: PKR 990. Ingredients: chicken, bread. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_054",
+    "category": "menu",
+    "subcategory": "Sandwich",
+    "title": "Grilled Cheese Sandwich",
+    "keywords": [
+      "sandwich",
+      "grilled"
+    ],
+    "search_priority": 1,
+    "content": "Grilled Cheese Sandwich is toasted sandwich with cheese. Price: PKR 790. Ingredients: bread, cheese. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_055",
+    "category": "menu",
+    "subcategory": "Wrap",
+    "title": "Chicken Wrap",
+    "keywords": [
+      "wrap",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Wrap is grilled chicken wrapped in tortilla. Price: PKR 890. Ingredients: chicken, tortilla. Spice level: Medium. Non-vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_056",
+    "category": "menu",
+    "subcategory": "Wrap",
+    "title": "Falafel Wrap",
+    "keywords": [
+      "wrap",
+      "falafel"
+    ],
+    "search_priority": 1,
+    "content": "Falafel Wrap is crispy falafel with vegetables. Price: PKR 850. Ingredients: falafel, tortilla. Spice level: Mild. Vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_057",
+    "category": "menu",
+    "subcategory": "Kids",
+    "title": "Kids Chicken Nuggets",
+    "keywords": [
+      "kids",
+      "kids"
+    ],
+    "search_priority": 1,
+    "content": "Kids Chicken Nuggets is crispy nuggets served with fries. Price: PKR 690. Ingredients: chicken. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_058",
+    "category": "menu",
+    "subcategory": "Kids",
+    "title": "Mini Cheese Pizza",
+    "keywords": [
+      "kids",
+      "mini"
+    ],
+    "search_priority": 1,
+    "content": "Mini Cheese Pizza is small cheese pizza. Price: PKR 790. Ingredients: cheese, dough. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_059",
+    "category": "menu",
+    "subcategory": "Breakfast",
+    "title": "Omelette Breakfast",
+    "keywords": [
+      "breakfast",
+      "omelette"
+    ],
+    "search_priority": 1,
+    "content": "Omelette Breakfast is omelette with toast. Price: PKR 750. Ingredients: egg, bread. Spice level: Mild. Vegetarian. Allergens: egg, gluten. Available daily."
+  },
+  {
+    "id": "MENU_060",
+    "category": "menu",
+    "subcategory": "Breakfast",
+    "title": "Pancake Stack",
+    "keywords": [
+      "breakfast",
+      "pancake"
+    ],
+    "search_priority": 1,
+    "content": "Pancake Stack is fluffy pancakes with syrup. Price: PKR 850. Ingredients: flour, milk. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_061",
+    "category": "menu",
+    "subcategory": "Combo",
+    "title": "Burger Combo",
+    "keywords": [
+      "combo",
+      "burger"
+    ],
+    "search_priority": 1,
+    "content": "Burger Combo is classic chicken burger with fries and drink. Price: PKR 1390. Ingredients: chicken, potato. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily."
+  },
+  {
+    "id": "MENU_062",
+    "category": "menu",
+    "subcategory": "Combo",
+    "title": "Pizza Combo",
+    "keywords": [
+      "combo",
+      "pizza"
+    ],
+    "search_priority": 1,
+    "content": "Pizza Combo is medium pizza with drink. Price: PKR 2490. Ingredients: pizza, drink. Spice level: Mild. Non-vegetarian. Allergens: dairy, gluten. Available daily."
+  },
+  {
+    "id": "MENU_063",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Strawberry Milkshake",
+    "keywords": [
+      "drink",
+      "strawberry"
+    ],
+    "search_priority": 1,
+    "content": "Strawberry Milkshake is creamy strawberry shake. Price: PKR 650. Ingredients: milk, strawberry. Spice level: Mild. Vegetarian. Allergens: dairy. Available daily."
+  },
+  {
+    "id": "MENU_064",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Iced Latte",
+    "keywords": [
+      "drink",
+      "iced"
+    ],
+    "search_priority": 1,
+    "content": "Iced Latte is espresso with chilled milk. Price: PKR 590. Ingredients: coffee, milk. Spice level: Mild. Vegetarian. Allergens: dairy. Available daily."
+  },
+  {
+    "id": "MENU_065",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Tiramisu",
+    "keywords": [
+      "dessert",
+      "tiramisu"
+    ],
+    "search_priority": 1,
+    "content": "Tiramisu is Italian coffee-flavored dessert. Price: PKR 850. Ingredients: coffee, cream. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily."
+  }
+]

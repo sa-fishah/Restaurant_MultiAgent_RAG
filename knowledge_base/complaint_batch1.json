@@ -1,0 +1,962 @@
+[
+  {
+    "id": "CP_001",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Item Delivered",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "wrong item delivered",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Item Delivered', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_002",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Item Delivered",
+    "title": "Verification Process",
+    "keywords": [
+      "wrong item delivered",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Item Delivered', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_003",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Item Delivered",
+    "title": "Resolution Policy",
+    "keywords": [
+      "wrong item delivered",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Item Delivered', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_004",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Item Delivered",
+    "title": "Customer Requirements",
+    "keywords": [
+      "wrong item delivered",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Item Delivered', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_005",
+    "category": "complaint_policy",
+    "subcategory": "Missing Item",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "missing item",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Item', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_006",
+    "category": "complaint_policy",
+    "subcategory": "Missing Item",
+    "title": "Verification Process",
+    "keywords": [
+      "missing item",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Item', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_007",
+    "category": "complaint_policy",
+    "subcategory": "Missing Item",
+    "title": "Resolution Policy",
+    "keywords": [
+      "missing item",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Item', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_008",
+    "category": "complaint_policy",
+    "subcategory": "Missing Item",
+    "title": "Customer Requirements",
+    "keywords": [
+      "missing item",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Item', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_009",
+    "category": "complaint_policy",
+    "subcategory": "Late Delivery",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "late delivery",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Late Delivery', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's apology policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_010",
+    "category": "complaint_policy",
+    "subcategory": "Late Delivery",
+    "title": "Verification Process",
+    "keywords": [
+      "late delivery",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Late Delivery', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's apology policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_011",
+    "category": "complaint_policy",
+    "subcategory": "Late Delivery",
+    "title": "Resolution Policy",
+    "keywords": [
+      "late delivery",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Late Delivery', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's apology policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_012",
+    "category": "complaint_policy",
+    "subcategory": "Late Delivery",
+    "title": "Customer Requirements",
+    "keywords": [
+      "late delivery",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Late Delivery', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's apology policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_013",
+    "category": "complaint_policy",
+    "subcategory": "Order Not Received",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "order not received",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Order Not Received', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's investigation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_014",
+    "category": "complaint_policy",
+    "subcategory": "Order Not Received",
+    "title": "Verification Process",
+    "keywords": [
+      "order not received",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Order Not Received', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's investigation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_015",
+    "category": "complaint_policy",
+    "subcategory": "Order Not Received",
+    "title": "Resolution Policy",
+    "keywords": [
+      "order not received",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Order Not Received', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's investigation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_016",
+    "category": "complaint_policy",
+    "subcategory": "Order Not Received",
+    "title": "Customer Requirements",
+    "keywords": [
+      "order not received",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Order Not Received', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's investigation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_017",
+    "category": "complaint_policy",
+    "subcategory": "Cold Food",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "cold food",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cold Food', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_018",
+    "category": "complaint_policy",
+    "subcategory": "Cold Food",
+    "title": "Verification Process",
+    "keywords": [
+      "cold food",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cold Food', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_019",
+    "category": "complaint_policy",
+    "subcategory": "Cold Food",
+    "title": "Resolution Policy",
+    "keywords": [
+      "cold food",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cold Food', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_020",
+    "category": "complaint_policy",
+    "subcategory": "Cold Food",
+    "title": "Customer Requirements",
+    "keywords": [
+      "cold food",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cold Food', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_021",
+    "category": "complaint_policy",
+    "subcategory": "Damaged Packaging",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "damaged packaging",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Damaged Packaging', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_022",
+    "category": "complaint_policy",
+    "subcategory": "Damaged Packaging",
+    "title": "Verification Process",
+    "keywords": [
+      "damaged packaging",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Damaged Packaging', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_023",
+    "category": "complaint_policy",
+    "subcategory": "Damaged Packaging",
+    "title": "Resolution Policy",
+    "keywords": [
+      "damaged packaging",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Damaged Packaging', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_024",
+    "category": "complaint_policy",
+    "subcategory": "Damaged Packaging",
+    "title": "Customer Requirements",
+    "keywords": [
+      "damaged packaging",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Damaged Packaging', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_025",
+    "category": "complaint_policy",
+    "subcategory": "Incorrect Bill",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "incorrect bill",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incorrect Bill', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's billing review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_026",
+    "category": "complaint_policy",
+    "subcategory": "Incorrect Bill",
+    "title": "Verification Process",
+    "keywords": [
+      "incorrect bill",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incorrect Bill', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's billing review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_027",
+    "category": "complaint_policy",
+    "subcategory": "Incorrect Bill",
+    "title": "Resolution Policy",
+    "keywords": [
+      "incorrect bill",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incorrect Bill', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's billing review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_028",
+    "category": "complaint_policy",
+    "subcategory": "Incorrect Bill",
+    "title": "Customer Requirements",
+    "keywords": [
+      "incorrect bill",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incorrect Bill', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's billing review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_029",
+    "category": "complaint_policy",
+    "subcategory": "Duplicate Charge",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "duplicate charge",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Duplicate Charge', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_030",
+    "category": "complaint_policy",
+    "subcategory": "Duplicate Charge",
+    "title": "Verification Process",
+    "keywords": [
+      "duplicate charge",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Duplicate Charge', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_031",
+    "category": "complaint_policy",
+    "subcategory": "Duplicate Charge",
+    "title": "Resolution Policy",
+    "keywords": [
+      "duplicate charge",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Duplicate Charge', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_032",
+    "category": "complaint_policy",
+    "subcategory": "Duplicate Charge",
+    "title": "Customer Requirements",
+    "keywords": [
+      "duplicate charge",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Duplicate Charge', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_033",
+    "category": "complaint_policy",
+    "subcategory": "Food Quality",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "food quality",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Food Quality', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality inspection policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_034",
+    "category": "complaint_policy",
+    "subcategory": "Food Quality",
+    "title": "Verification Process",
+    "keywords": [
+      "food quality",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Food Quality', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality inspection policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_035",
+    "category": "complaint_policy",
+    "subcategory": "Food Quality",
+    "title": "Resolution Policy",
+    "keywords": [
+      "food quality",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Food Quality', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality inspection policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_036",
+    "category": "complaint_policy",
+    "subcategory": "Food Quality",
+    "title": "Customer Requirements",
+    "keywords": [
+      "food quality",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Food Quality', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality inspection policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_037",
+    "category": "complaint_policy",
+    "subcategory": "Missing Drink",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "missing drink",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Drink', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_038",
+    "category": "complaint_policy",
+    "subcategory": "Missing Drink",
+    "title": "Verification Process",
+    "keywords": [
+      "missing drink",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Drink', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_039",
+    "category": "complaint_policy",
+    "subcategory": "Missing Drink",
+    "title": "Resolution Policy",
+    "keywords": [
+      "missing drink",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Drink', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_040",
+    "category": "complaint_policy",
+    "subcategory": "Missing Drink",
+    "title": "Customer Requirements",
+    "keywords": [
+      "missing drink",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Drink', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_041",
+    "category": "complaint_policy",
+    "subcategory": "Missing Dessert",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "missing dessert",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Dessert', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_042",
+    "category": "complaint_policy",
+    "subcategory": "Missing Dessert",
+    "title": "Verification Process",
+    "keywords": [
+      "missing dessert",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Dessert', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_043",
+    "category": "complaint_policy",
+    "subcategory": "Missing Dessert",
+    "title": "Resolution Policy",
+    "keywords": [
+      "missing dessert",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Dessert', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_044",
+    "category": "complaint_policy",
+    "subcategory": "Missing Dessert",
+    "title": "Customer Requirements",
+    "keywords": [
+      "missing dessert",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Missing Dessert', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's redelivery policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_045",
+    "category": "complaint_policy",
+    "subcategory": "Cancelled Order",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "cancelled order",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cancelled Order', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund process policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_046",
+    "category": "complaint_policy",
+    "subcategory": "Cancelled Order",
+    "title": "Verification Process",
+    "keywords": [
+      "cancelled order",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cancelled Order', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund process policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_047",
+    "category": "complaint_policy",
+    "subcategory": "Cancelled Order",
+    "title": "Resolution Policy",
+    "keywords": [
+      "cancelled order",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cancelled Order', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund process policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_048",
+    "category": "complaint_policy",
+    "subcategory": "Cancelled Order",
+    "title": "Customer Requirements",
+    "keywords": [
+      "cancelled order",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Cancelled Order', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund process policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_049",
+    "category": "complaint_policy",
+    "subcategory": "Delivery Delay",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "delivery delay",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Delivery Delay', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's compensation review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_050",
+    "category": "complaint_policy",
+    "subcategory": "Delivery Delay",
+    "title": "Verification Process",
+    "keywords": [
+      "delivery delay",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Delivery Delay', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's compensation review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_051",
+    "category": "complaint_policy",
+    "subcategory": "Delivery Delay",
+    "title": "Resolution Policy",
+    "keywords": [
+      "delivery delay",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Delivery Delay', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's compensation review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_052",
+    "category": "complaint_policy",
+    "subcategory": "Delivery Delay",
+    "title": "Customer Requirements",
+    "keywords": [
+      "delivery delay",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Delivery Delay', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's compensation review policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_053",
+    "category": "complaint_policy",
+    "subcategory": "Spilled Food",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "spilled food",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Spilled Food', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_054",
+    "category": "complaint_policy",
+    "subcategory": "Spilled Food",
+    "title": "Verification Process",
+    "keywords": [
+      "spilled food",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Spilled Food', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_055",
+    "category": "complaint_policy",
+    "subcategory": "Spilled Food",
+    "title": "Resolution Policy",
+    "keywords": [
+      "spilled food",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Spilled Food', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_056",
+    "category": "complaint_policy",
+    "subcategory": "Spilled Food",
+    "title": "Customer Requirements",
+    "keywords": [
+      "spilled food",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Spilled Food', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_057",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Beverage",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "wrong beverage",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Beverage', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_058",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Beverage",
+    "title": "Verification Process",
+    "keywords": [
+      "wrong beverage",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Beverage', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_059",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Beverage",
+    "title": "Resolution Policy",
+    "keywords": [
+      "wrong beverage",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Beverage', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_060",
+    "category": "complaint_policy",
+    "subcategory": "Wrong Beverage",
+    "title": "Customer Requirements",
+    "keywords": [
+      "wrong beverage",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Wrong Beverage', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_061",
+    "category": "complaint_policy",
+    "subcategory": "Allergen Concern",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "allergen concern",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Allergen Concern', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's priority escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_062",
+    "category": "complaint_policy",
+    "subcategory": "Allergen Concern",
+    "title": "Verification Process",
+    "keywords": [
+      "allergen concern",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Allergen Concern', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's priority escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_063",
+    "category": "complaint_policy",
+    "subcategory": "Allergen Concern",
+    "title": "Resolution Policy",
+    "keywords": [
+      "allergen concern",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Allergen Concern', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's priority escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_064",
+    "category": "complaint_policy",
+    "subcategory": "Allergen Concern",
+    "title": "Customer Requirements",
+    "keywords": [
+      "allergen concern",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Allergen Concern', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's priority escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_065",
+    "category": "complaint_policy",
+    "subcategory": "Undercooked Food",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "undercooked food",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Undercooked Food', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_066",
+    "category": "complaint_policy",
+    "subcategory": "Undercooked Food",
+    "title": "Verification Process",
+    "keywords": [
+      "undercooked food",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Undercooked Food', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_067",
+    "category": "complaint_policy",
+    "subcategory": "Undercooked Food",
+    "title": "Resolution Policy",
+    "keywords": [
+      "undercooked food",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Undercooked Food', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_068",
+    "category": "complaint_policy",
+    "subcategory": "Undercooked Food",
+    "title": "Customer Requirements",
+    "keywords": [
+      "undercooked food",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Undercooked Food', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's quality escalation policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_069",
+    "category": "complaint_policy",
+    "subcategory": "Overcooked Food",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "overcooked food",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Overcooked Food', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_070",
+    "category": "complaint_policy",
+    "subcategory": "Overcooked Food",
+    "title": "Verification Process",
+    "keywords": [
+      "overcooked food",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Overcooked Food', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_071",
+    "category": "complaint_policy",
+    "subcategory": "Overcooked Food",
+    "title": "Resolution Policy",
+    "keywords": [
+      "overcooked food",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Overcooked Food', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_072",
+    "category": "complaint_policy",
+    "subcategory": "Overcooked Food",
+    "title": "Customer Requirements",
+    "keywords": [
+      "overcooked food",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Overcooked Food', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's replacement policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_073",
+    "category": "complaint_policy",
+    "subcategory": "Incomplete Combo",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "incomplete combo",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incomplete Combo', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's missing item resolution policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_074",
+    "category": "complaint_policy",
+    "subcategory": "Incomplete Combo",
+    "title": "Verification Process",
+    "keywords": [
+      "incomplete combo",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incomplete Combo', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's missing item resolution policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_075",
+    "category": "complaint_policy",
+    "subcategory": "Incomplete Combo",
+    "title": "Resolution Policy",
+    "keywords": [
+      "incomplete combo",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incomplete Combo', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's missing item resolution policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_076",
+    "category": "complaint_policy",
+    "subcategory": "Incomplete Combo",
+    "title": "Customer Requirements",
+    "keywords": [
+      "incomplete combo",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Incomplete Combo', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's missing item resolution policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_077",
+    "category": "complaint_policy",
+    "subcategory": "Refund Request",
+    "title": "Reporting Procedure",
+    "keywords": [
+      "refund request",
+      "reporting procedure"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Refund Request', the reporting procedure should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund eligibility policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_078",
+    "category": "complaint_policy",
+    "subcategory": "Refund Request",
+    "title": "Verification Process",
+    "keywords": [
+      "refund request",
+      "verification process"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Refund Request', the verification process should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund eligibility policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_079",
+    "category": "complaint_policy",
+    "subcategory": "Refund Request",
+    "title": "Resolution Policy",
+    "keywords": [
+      "refund request",
+      "resolution policy"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Refund Request', the resolution policy should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund eligibility policy when eligible. Every case is reviewed individually according to company guidelines."
+  },
+  {
+    "id": "CP_080",
+    "category": "complaint_policy",
+    "subcategory": "Refund Request",
+    "title": "Customer Requirements",
+    "keywords": [
+      "refund request",
+      "customer requirements"
+    ],
+    "search_priority": 1,
+    "content": "For complaints regarding 'Refund Request', the customer requirements should be followed. Customer support collects the order number and relevant details, verifies the complaint, and applies the restaurant's refund eligibility policy when eligible. Every case is reviewed individually according to company guidelines."
+  }
+]

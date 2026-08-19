@@ -1,0 +1,938 @@
+[
+  {
+    "id": "MENU_066",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Garlic Bread",
+    "keywords": [
+      "appetizer",
+      "garlic"
+    ],
+    "search_priority": 1,
+    "content": "Garlic Bread is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_067",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Cheese Fries",
+    "keywords": [
+      "appetizer",
+      "cheese"
+    ],
+    "search_priority": 1,
+    "content": "Cheese Fries is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_068",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Spring Rolls",
+    "keywords": [
+      "appetizer",
+      "spring"
+    ],
+    "search_priority": 1,
+    "content": "Spring Rolls is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_069",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Dynamite Shrimp",
+    "keywords": [
+      "appetizer",
+      "dynamite"
+    ],
+    "search_priority": 1,
+    "content": "Dynamite Shrimp is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_070",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Stuffed Mushrooms",
+    "keywords": [
+      "appetizer",
+      "stuffed"
+    ],
+    "search_priority": 1,
+    "content": "Stuffed Mushrooms is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_071",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Nachos",
+    "keywords": [
+      "appetizer",
+      "nachos"
+    ],
+    "search_priority": 1,
+    "content": "Nachos is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_072",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Chicken Nuggets",
+    "keywords": [
+      "appetizer",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Nuggets is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_073",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Onion Rings",
+    "keywords": [
+      "appetizer",
+      "onion"
+    ],
+    "search_priority": 1,
+    "content": "Onion Rings is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_074",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Mozzarella Bites",
+    "keywords": [
+      "appetizer",
+      "mozzarella"
+    ],
+    "search_priority": 1,
+    "content": "Mozzarella Bites is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_075",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Potato Wedges",
+    "keywords": [
+      "appetizer",
+      "potato"
+    ],
+    "search_priority": 1,
+    "content": "Potato Wedges is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_076",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Tomato Soup",
+    "keywords": [
+      "soup",
+      "tomato"
+    ],
+    "search_priority": 1,
+    "content": "Tomato Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_077",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Vegetable Soup",
+    "keywords": [
+      "soup",
+      "vegetable"
+    ],
+    "search_priority": 1,
+    "content": "Vegetable Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_078",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Thai Soup",
+    "keywords": [
+      "soup",
+      "thai"
+    ],
+    "search_priority": 1,
+    "content": "Thai Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_079",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Lentil Soup",
+    "keywords": [
+      "soup",
+      "lentil"
+    ],
+    "search_priority": 1,
+    "content": "Lentil Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_080",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Seafood Soup",
+    "keywords": [
+      "soup",
+      "seafood"
+    ],
+    "search_priority": 1,
+    "content": "Seafood Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_081",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Minestrone",
+    "keywords": [
+      "soup",
+      "minestrone"
+    ],
+    "search_priority": 1,
+    "content": "Minestrone is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_082",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Pumpkin Soup",
+    "keywords": [
+      "soup",
+      "pumpkin"
+    ],
+    "search_priority": 1,
+    "content": "Pumpkin Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_083",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Broccoli Soup",
+    "keywords": [
+      "soup",
+      "broccoli"
+    ],
+    "search_priority": 1,
+    "content": "Broccoli Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_084",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Garden Salad",
+    "keywords": [
+      "salad",
+      "garden"
+    ],
+    "search_priority": 1,
+    "content": "Garden Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_085",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Russian Salad",
+    "keywords": [
+      "salad",
+      "russian"
+    ],
+    "search_priority": 1,
+    "content": "Russian Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_086",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Coleslaw",
+    "keywords": [
+      "salad",
+      "coleslaw"
+    ],
+    "search_priority": 1,
+    "content": "Coleslaw is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_087",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Quinoa Salad",
+    "keywords": [
+      "salad",
+      "quinoa"
+    ],
+    "search_priority": 1,
+    "content": "Quinoa Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_088",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Pasta Salad",
+    "keywords": [
+      "salad",
+      "pasta"
+    ],
+    "search_priority": 1,
+    "content": "Pasta Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_089",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Fruit Salad",
+    "keywords": [
+      "salad",
+      "fruit"
+    ],
+    "search_priority": 1,
+    "content": "Fruit Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_090",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Avocado Salad",
+    "keywords": [
+      "salad",
+      "avocado"
+    ],
+    "search_priority": 1,
+    "content": "Avocado Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_091",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Chicken Caesar Deluxe",
+    "keywords": [
+      "salad",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Caesar Deluxe is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_092",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Mushroom Burger",
+    "keywords": [
+      "burger",
+      "mushroom"
+    ],
+    "search_priority": 1,
+    "content": "Mushroom Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_093",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Jalapeno Burger",
+    "keywords": [
+      "burger",
+      "jalapeno"
+    ],
+    "search_priority": 1,
+    "content": "Jalapeno Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_094",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Cheese Lover Burger",
+    "keywords": [
+      "burger",
+      "cheese"
+    ],
+    "search_priority": 1,
+    "content": "Cheese Lover Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_095",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Grilled Chicken Burger",
+    "keywords": [
+      "burger",
+      "grilled"
+    ],
+    "search_priority": 1,
+    "content": "Grilled Chicken Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_096",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Double Zinger",
+    "keywords": [
+      "burger",
+      "double"
+    ],
+    "search_priority": 1,
+    "content": "Double Zinger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_097",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Smoky BBQ Burger",
+    "keywords": [
+      "burger",
+      "smoky"
+    ],
+    "search_priority": 1,
+    "content": "Smoky BBQ Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_098",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Spicy Crunch Burger",
+    "keywords": [
+      "burger",
+      "spicy"
+    ],
+    "search_priority": 1,
+    "content": "Spicy Crunch Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_099",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Beef Deluxe",
+    "keywords": [
+      "burger",
+      "beef"
+    ],
+    "search_priority": 1,
+    "content": "Beef Deluxe is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_100",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Pesto Pasta",
+    "keywords": [
+      "pasta",
+      "pesto"
+    ],
+    "search_priority": 1,
+    "content": "Pesto Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_101",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Creamy Mushroom Pasta",
+    "keywords": [
+      "pasta",
+      "creamy"
+    ],
+    "search_priority": 1,
+    "content": "Creamy Mushroom Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_102",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Arrabbiata Pasta",
+    "keywords": [
+      "pasta",
+      "arrabbiata"
+    ],
+    "search_priority": 1,
+    "content": "Arrabbiata Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_103",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Seafood Pasta",
+    "keywords": [
+      "pasta",
+      "seafood"
+    ],
+    "search_priority": 1,
+    "content": "Seafood Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_104",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Lasagna",
+    "keywords": [
+      "pasta",
+      "lasagna"
+    ],
+    "search_priority": 1,
+    "content": "Lasagna is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_105",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Spinach Pasta",
+    "keywords": [
+      "pasta",
+      "spinach"
+    ],
+    "search_priority": 1,
+    "content": "Spinach Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_106",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Haleem",
+    "keywords": [
+      "pakistani",
+      "haleem"
+    ],
+    "search_priority": 1,
+    "content": "Haleem is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_107",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Chicken Qorma",
+    "keywords": [
+      "pakistani",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Qorma is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_108",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Mutton Qorma",
+    "keywords": [
+      "pakistani",
+      "mutton"
+    ],
+    "search_priority": 1,
+    "content": "Mutton Qorma is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_109",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Daal Makhni",
+    "keywords": [
+      "pakistani",
+      "daal"
+    ],
+    "search_priority": 1,
+    "content": "Daal Makhni is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_110",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Mix Vegetables",
+    "keywords": [
+      "pakistani",
+      "mix"
+    ],
+    "search_priority": 1,
+    "content": "Mix Vegetables is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_111",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "White Karahi",
+    "keywords": [
+      "pakistani",
+      "white"
+    ],
+    "search_priority": 1,
+    "content": "White Karahi is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_112",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Paya",
+    "keywords": [
+      "pakistani",
+      "paya"
+    ],
+    "search_priority": 1,
+    "content": "Paya is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_113",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Chapli Kebab",
+    "keywords": [
+      "pakistani",
+      "chapli"
+    ],
+    "search_priority": 1,
+    "content": "Chapli Kebab is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_114",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Chicken Seekh Kebab",
+    "keywords": [
+      "bbq",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Seekh Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_115",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Beef Seekh Kebab",
+    "keywords": [
+      "bbq",
+      "beef"
+    ],
+    "search_priority": 1,
+    "content": "Beef Seekh Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_116",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Chicken Boti",
+    "keywords": [
+      "bbq",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Boti is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_117",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Mutton Chops",
+    "keywords": [
+      "bbq",
+      "mutton"
+    ],
+    "search_priority": 1,
+    "content": "Mutton Chops is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_118",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Fish Tikka",
+    "keywords": [
+      "bbq",
+      "fish"
+    ],
+    "search_priority": 1,
+    "content": "Fish Tikka is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_119",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Chicken Cheese Kebab",
+    "keywords": [
+      "bbq",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Cheese Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_120",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Vegetable Fried Rice",
+    "keywords": [
+      "chinese",
+      "vegetable"
+    ],
+    "search_priority": 1,
+    "content": "Vegetable Fried Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_121",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Egg Fried Rice",
+    "keywords": [
+      "chinese",
+      "egg"
+    ],
+    "search_priority": 1,
+    "content": "Egg Fried Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_122",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Chicken Shashlik",
+    "keywords": [
+      "chinese",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Shashlik is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_123",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Garlic Chicken",
+    "keywords": [
+      "chinese",
+      "garlic"
+    ],
+    "search_priority": 1,
+    "content": "Garlic Chicken is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_124",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Black Pepper Beef",
+    "keywords": [
+      "chinese",
+      "black"
+    ],
+    "search_priority": 1,
+    "content": "Black Pepper Beef is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_125",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Chicken Manchurian",
+    "keywords": [
+      "chinese",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Manchurian is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_126",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Chicken Spring Noodles",
+    "keywords": [
+      "chinese",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Spring Noodles is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_127",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Szechuan Rice",
+    "keywords": [
+      "chinese",
+      "szechuan"
+    ],
+    "search_priority": 1,
+    "content": "Szechuan Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_128",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Apple Pie",
+    "keywords": [
+      "dessert",
+      "apple"
+    ],
+    "search_priority": 1,
+    "content": "Apple Pie is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_129",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Carrot Cake",
+    "keywords": [
+      "dessert",
+      "carrot"
+    ],
+    "search_priority": 1,
+    "content": "Carrot Cake is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_130",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Ice Cream Sundae",
+    "keywords": [
+      "dessert",
+      "ice"
+    ],
+    "search_priority": 1,
+    "content": "Ice Cream Sundae is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_131",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Kheer",
+    "keywords": [
+      "dessert",
+      "kheer"
+    ],
+    "search_priority": 1,
+    "content": "Kheer is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_132",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Molten Brownie",
+    "keywords": [
+      "dessert",
+      "molten"
+    ],
+    "search_priority": 1,
+    "content": "Molten Brownie is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_133",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Red Velvet Cake",
+    "keywords": [
+      "dessert",
+      "red"
+    ],
+    "search_priority": 1,
+    "content": "Red Velvet Cake is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_134",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Espresso",
+    "keywords": [
+      "drink",
+      "espresso"
+    ],
+    "search_priority": 1,
+    "content": "Espresso is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_135",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Latte",
+    "keywords": [
+      "drink",
+      "latte"
+    ],
+    "search_priority": 1,
+    "content": "Latte is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_136",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Green Tea",
+    "keywords": [
+      "drink",
+      "green"
+    ],
+    "search_priority": 1,
+    "content": "Green Tea is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_137",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Lemon Mint",
+    "keywords": [
+      "drink",
+      "lemon"
+    ],
+    "search_priority": 1,
+    "content": "Lemon Mint is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_138",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Mango Juice",
+    "keywords": [
+      "drink",
+      "mango"
+    ],
+    "search_priority": 1,
+    "content": "Mango Juice is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_139",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Orange Juice",
+    "keywords": [
+      "drink",
+      "orange"
+    ],
+    "search_priority": 1,
+    "content": "Orange Juice is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_140",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Chocolate Shake",
+    "keywords": [
+      "drink",
+      "chocolate"
+    ],
+    "search_priority": 1,
+    "content": "Chocolate Shake is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_141",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Vanilla Milkshake",
+    "keywords": [
+      "drink",
+      "vanilla"
+    ],
+    "search_priority": 1,
+    "content": "Vanilla Milkshake is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_142",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Iced Tea",
+    "keywords": [
+      "drink",
+      "iced"
+    ],
+    "search_priority": 1,
+    "content": "Iced Tea is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  },
+  {
+    "id": "MENU_143",
+    "category": "menu",
+    "subcategory": "Drink",
+    "title": "Fresh Lime",
+    "keywords": [
+      "drink",
+      "fresh"
+    ],
+    "search_priority": 1,
+    "content": "Fresh Lime is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering."
+  }
+]

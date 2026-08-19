@@ -1,0 +1,554 @@
+[
+  {
+    "id": "GEN_001",
+    "category": "general",
+    "subcategory": "Restaurant Information",
+    "title": "Restaurant Overview",
+    "keywords": [
+      "restaurant",
+      "overview"
+    ],
+    "search_priority": 1,
+    "content": "Urban Spice Kitchen is a family-friendly restaurant located in Johar Town, Lahore. It serves Pakistani, Italian, Chinese, BBQ, burgers, desserts and beverages in a modern casual dining environment."
+  },
+  {
+    "id": "GEN_002",
+    "category": "general",
+    "subcategory": "Restaurant Information",
+    "title": "Cuisine",
+    "keywords": [
+      "cuisine"
+    ],
+    "search_priority": 1,
+    "content": "The restaurant specializes in Pakistani, Italian, Chinese, BBQ and fast-food dishes prepared with fresh ingredients."
+  },
+  {
+    "id": "GEN_003",
+    "category": "general",
+    "subcategory": "Location",
+    "title": "Address",
+    "keywords": [
+      "address",
+      "location"
+    ],
+    "search_priority": 1,
+    "content": "Urban Spice Kitchen is located at 245 Canal View Road, Johar Town, Lahore, Pakistan."
+  },
+  {
+    "id": "GEN_004",
+    "category": "general",
+    "subcategory": "Contact",
+    "title": "Phone",
+    "keywords": [
+      "phone"
+    ],
+    "search_priority": 1,
+    "content": "Customers can contact the restaurant by phone at +92-42-3588-4500 during business hours."
+  },
+  {
+    "id": "GEN_005",
+    "category": "general",
+    "subcategory": "Contact",
+    "title": "WhatsApp",
+    "keywords": [
+      "whatsapp"
+    ],
+    "search_priority": 1,
+    "content": "WhatsApp support is available at +92-300-1234567 for reservations and inquiries."
+  },
+  {
+    "id": "GEN_006",
+    "category": "general",
+    "subcategory": "Hours",
+    "title": "Weekday Hours",
+    "keywords": [
+      "hours"
+    ],
+    "search_priority": 1,
+    "content": "Monday to Thursday opening hours are 11:00 AM to 10:00 PM."
+  },
+  {
+    "id": "GEN_007",
+    "category": "general",
+    "subcategory": "Hours",
+    "title": "Weekend Hours",
+    "keywords": [
+      "hours"
+    ],
+    "search_priority": 1,
+    "content": "Friday to Sunday opening hours are 11:00 AM to 11:00 PM."
+  },
+  {
+    "id": "GEN_008",
+    "category": "general",
+    "subcategory": "Reservations",
+    "title": "Reservation Policy",
+    "keywords": [
+      "reservation"
+    ],
+    "search_priority": 1,
+    "content": "Reservations can be made by phone, WhatsApp or through the restaurant website."
+  },
+  {
+    "id": "GEN_009",
+    "category": "general",
+    "subcategory": "Parking",
+    "title": "Parking",
+    "keywords": [
+      "parking"
+    ],
+    "search_priority": 1,
+    "content": "Free parking is available for approximately 60 vehicles."
+  },
+  {
+    "id": "GEN_010",
+    "category": "general",
+    "subcategory": "Facilities",
+    "title": "Wi-Fi",
+    "keywords": [
+      "wifi"
+    ],
+    "search_priority": 1,
+    "content": "Free Wi-Fi is available for all dine-in customers."
+  },
+  {
+    "id": "GEN_011",
+    "category": "general",
+    "subcategory": "Facilities",
+    "title": "Prayer Area",
+    "keywords": [
+      "prayer"
+    ],
+    "search_priority": 1,
+    "content": "A clean prayer area is available for guests."
+  },
+  {
+    "id": "GEN_012",
+    "category": "general",
+    "subcategory": "Facilities",
+    "title": "Kids Area",
+    "keywords": [
+      "kids"
+    ],
+    "search_priority": 1,
+    "content": "A dedicated kids play area is available for families."
+  },
+  {
+    "id": "GEN_013",
+    "category": "general",
+    "subcategory": "Facilities",
+    "title": "Accessibility",
+    "keywords": [
+      "wheelchair"
+    ],
+    "search_priority": 1,
+    "content": "The restaurant is wheelchair accessible."
+  },
+  {
+    "id": "GEN_014",
+    "category": "general",
+    "subcategory": "Payments",
+    "title": "Payment Methods",
+    "keywords": [
+      "payment"
+    ],
+    "search_priority": 1,
+    "content": "Cash, Visa, Mastercard, debit cards, Apple Pay and Google Pay are accepted."
+  },
+  {
+    "id": "GEN_015",
+    "category": "general",
+    "subcategory": "Delivery",
+    "title": "Delivery Area",
+    "keywords": [
+      "delivery"
+    ],
+    "search_priority": 1,
+    "content": "Home delivery is available within a 12 km radius."
+  },
+  {
+    "id": "GEN_016",
+    "category": "general",
+    "subcategory": "Delivery",
+    "title": "Delivery Time",
+    "keywords": [
+      "delivery"
+    ],
+    "search_priority": 1,
+    "content": "Average delivery time is 30 to 45 minutes depending on traffic."
+  },
+  {
+    "id": "GEN_017",
+    "category": "general",
+    "subcategory": "Policy",
+    "title": "Outside Food",
+    "keywords": [
+      "policy"
+    ],
+    "search_priority": 1,
+    "content": "Outside food and drinks are not permitted."
+  },
+  {
+    "id": "GEN_018",
+    "category": "general",
+    "subcategory": "Policy",
+    "title": "Smoking",
+    "keywords": [
+      "smoking"
+    ],
+    "search_priority": 1,
+    "content": "Smoking is prohibited inside the restaurant."
+  },
+  {
+    "id": "GEN_019",
+    "category": "general",
+    "subcategory": "Policy",
+    "title": "Pets",
+    "keywords": [
+      "pets"
+    ],
+    "search_priority": 1,
+    "content": "Pets are not allowed except certified service animals."
+  },
+  {
+    "id": "GEN_020",
+    "category": "general",
+    "subcategory": "Policy",
+    "title": "Dress Code",
+    "keywords": [
+      "dress"
+    ],
+    "search_priority": 1,
+    "content": "There is no strict dress code; smart casual attire is recommended."
+  },
+  {
+    "id": "GEN_021",
+    "category": "general",
+    "subcategory": "Events",
+    "title": "Private Events",
+    "keywords": [
+      "events"
+    ],
+    "search_priority": 1,
+    "content": "Private birthday and corporate events can be arranged with advance booking."
+  },
+  {
+    "id": "GEN_022",
+    "category": "general",
+    "subcategory": "Facilities",
+    "title": "Power Backup",
+    "keywords": [
+      "power"
+    ],
+    "search_priority": 1,
+    "content": "The restaurant has backup power to ensure uninterrupted service."
+  },
+  {
+    "id": "GEN_023",
+    "category": "general",
+    "subcategory": "General",
+    "title": "Peak Hours",
+    "keywords": [
+      "peak"
+    ],
+    "search_priority": 1,
+    "content": "Peak dining hours are 7 PM to 9 PM."
+  },
+  {
+    "id": "GEN_024",
+    "category": "general",
+    "subcategory": "General",
+    "title": "Takeaway",
+    "keywords": [
+      "takeaway"
+    ],
+    "search_priority": 1,
+    "content": "Takeaway service is available during all operating hours."
+  },
+  {
+    "id": "GEN_025",
+    "category": "general",
+    "subcategory": "General",
+    "title": "Online Ordering",
+    "keywords": [
+      "online"
+    ],
+    "search_priority": 1,
+    "content": "Orders can be placed through the website or WhatsApp."
+  },
+  {
+    "id": "GEN_026",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "What are your opening hours?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: What are your opening hours? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_027",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have parking?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have parking? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_028",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you accept reservations?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you accept reservations? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_029",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you offer delivery?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you offer delivery? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_030",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have Wi-Fi?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have Wi-Fi? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_031",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Is the restaurant family friendly?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Is the restaurant family friendly? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_032",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you accept cards?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you accept cards? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_033",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have a prayer area?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have a prayer area? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_034",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Can I host a birthday party?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Can I host a birthday party? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_035",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Is outdoor seating available?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Is outdoor seating available? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_036",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you serve vegetarian food?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you serve vegetarian food? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_037",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Can I order online?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Can I order online? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_038",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have wheelchair access?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have wheelchair access? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_039",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Can I cancel my reservation?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Can I cancel my reservation? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_040",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you allow pets?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you allow pets? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_041",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you provide takeaway?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you provide takeaway? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_042",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "What cuisines do you serve?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: What cuisines do you serve? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_043",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have private dining?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have private dining? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_044",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Is smoking allowed?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Is smoking allowed? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_045",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Where are you located?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Where are you located? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_046",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "How can I contact you?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: How can I contact you? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_047",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you have kids seating?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you have kids seating? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_048",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "What are peak hours?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: What are peak hours? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_049",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Is there free parking?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Is there free parking? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  },
+  {
+    "id": "GEN_050",
+    "category": "general",
+    "subcategory": "FAQ",
+    "title": "Do you close on holidays?",
+    "keywords": [
+      "faq"
+    ],
+    "search_priority": 1,
+    "content": "FAQ: Do you close on holidays? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support."
+  }
+]

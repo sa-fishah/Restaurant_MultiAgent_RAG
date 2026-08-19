@@ -1,0 +1,2270 @@
+[
+    {
+        "id": "GEN_001",
+        "category": "general",
+        "subcategory": "Restaurant Information",
+        "title": "Restaurant Overview",
+        "content": "Urban Spice Kitchen is a family-friendly restaurant located in Johar Town, Lahore. It serves Pakistani, Italian, Chinese, BBQ, burgers, desserts and beverages in a modern casual dining environment.",
+        "keywords": [
+            "restaurant",
+            "overview"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_002",
+        "category": "general",
+        "subcategory": "Restaurant Information",
+        "title": "Cuisine",
+        "content": "The restaurant specializes in Pakistani, Italian, Chinese, BBQ and fast-food dishes prepared with fresh ingredients.",
+        "keywords": [
+            "cuisine"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_003",
+        "category": "general",
+        "subcategory": "Location",
+        "title": "Address",
+        "content": "Urban Spice Kitchen is located at 245 Canal View Road, Johar Town, Lahore, Pakistan.",
+        "keywords": [
+            "address",
+            "location"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_004",
+        "category": "general",
+        "subcategory": "Contact",
+        "title": "Phone",
+        "content": "Customers can contact the restaurant by phone at +92-42-3588-4500 during business hours.",
+        "keywords": [
+            "phone"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_005",
+        "category": "general",
+        "subcategory": "Contact",
+        "title": "WhatsApp",
+        "content": "WhatsApp support is available at +92-300-1234567 for reservations and inquiries.",
+        "keywords": [
+            "whatsapp"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_006",
+        "category": "general",
+        "subcategory": "Hours",
+        "title": "Weekday Hours",
+        "content": "Monday to Thursday opening hours are 11:00 AM to 10:00 PM.",
+        "keywords": [
+            "hours"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_007",
+        "category": "general",
+        "subcategory": "Hours",
+        "title": "Weekend Hours",
+        "content": "Friday to Sunday opening hours are 11:00 AM to 11:00 PM.",
+        "keywords": [
+            "hours"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_008",
+        "category": "general",
+        "subcategory": "Reservations",
+        "title": "Reservation Policy",
+        "content": "Reservations can be made by phone, WhatsApp or through the restaurant website.",
+        "keywords": [
+            "reservation"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_009",
+        "category": "general",
+        "subcategory": "Parking",
+        "title": "Parking",
+        "content": "Free parking is available for approximately 60 vehicles.",
+        "keywords": [
+            "parking"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_010",
+        "category": "general",
+        "subcategory": "Facilities",
+        "title": "Wi-Fi",
+        "content": "Free Wi-Fi is available for all dine-in customers.",
+        "keywords": [
+            "wifi"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_011",
+        "category": "general",
+        "subcategory": "Facilities",
+        "title": "Prayer Area",
+        "content": "A clean prayer area is available for guests.",
+        "keywords": [
+            "prayer"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_012",
+        "category": "general",
+        "subcategory": "Facilities",
+        "title": "Kids Area",
+        "content": "A dedicated kids play area is available for families.",
+        "keywords": [
+            "kids"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_013",
+        "category": "general",
+        "subcategory": "Facilities",
+        "title": "Accessibility",
+        "content": "The restaurant is wheelchair accessible.",
+        "keywords": [
+            "wheelchair"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_014",
+        "category": "general",
+        "subcategory": "Payments",
+        "title": "Payment Methods",
+        "content": "Cash, Visa, Mastercard, debit cards, Apple Pay and Google Pay are accepted.",
+        "keywords": [
+            "payment"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_015",
+        "category": "general",
+        "subcategory": "Delivery",
+        "title": "Delivery Area",
+        "content": "Home delivery is available within a 12 km radius.",
+        "keywords": [
+            "delivery"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_016",
+        "category": "general",
+        "subcategory": "Delivery",
+        "title": "Delivery Time",
+        "content": "Average delivery time is 30 to 45 minutes depending on traffic.",
+        "keywords": [
+            "delivery"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_017",
+        "category": "general",
+        "subcategory": "Policy",
+        "title": "Outside Food",
+        "content": "Outside food and drinks are not permitted.",
+        "keywords": [
+            "policy"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_018",
+        "category": "general",
+        "subcategory": "Policy",
+        "title": "Smoking",
+        "content": "Smoking is prohibited inside the restaurant.",
+        "keywords": [
+            "smoking"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_019",
+        "category": "general",
+        "subcategory": "Policy",
+        "title": "Pets",
+        "content": "Pets are not allowed except certified service animals.",
+        "keywords": [
+            "pets"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_020",
+        "category": "general",
+        "subcategory": "Policy",
+        "title": "Dress Code",
+        "content": "There is no strict dress code; smart casual attire is recommended.",
+        "keywords": [
+            "dress"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_021",
+        "category": "general",
+        "subcategory": "Events",
+        "title": "Private Events",
+        "content": "Private birthday and corporate events can be arranged with advance booking.",
+        "keywords": [
+            "events"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_022",
+        "category": "general",
+        "subcategory": "Facilities",
+        "title": "Power Backup",
+        "content": "The restaurant has backup power to ensure uninterrupted service.",
+        "keywords": [
+            "power"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_023",
+        "category": "general",
+        "subcategory": "General",
+        "title": "Peak Hours",
+        "content": "Peak dining hours are 7 PM to 9 PM.",
+        "keywords": [
+            "peak"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_024",
+        "category": "general",
+        "subcategory": "General",
+        "title": "Takeaway",
+        "content": "Takeaway service is available during all operating hours.",
+        "keywords": [
+            "takeaway"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_025",
+        "category": "general",
+        "subcategory": "General",
+        "title": "Online Ordering",
+        "content": "Orders can be placed through the website or WhatsApp.",
+        "keywords": [
+            "online"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_026",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "What are your opening hours?",
+        "content": "FAQ: What are your opening hours? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_027",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have parking?",
+        "content": "FAQ: Do you have parking? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_028",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you accept reservations?",
+        "content": "FAQ: Do you accept reservations? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_029",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you offer delivery?",
+        "content": "FAQ: Do you offer delivery? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_030",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have Wi-Fi?",
+        "content": "FAQ: Do you have Wi-Fi? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_031",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Is the restaurant family friendly?",
+        "content": "FAQ: Is the restaurant family friendly? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_032",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you accept cards?",
+        "content": "FAQ: Do you accept cards? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_033",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have a prayer area?",
+        "content": "FAQ: Do you have a prayer area? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_034",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Can I host a birthday party?",
+        "content": "FAQ: Can I host a birthday party? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_035",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Is outdoor seating available?",
+        "content": "FAQ: Is outdoor seating available? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_036",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you serve vegetarian food?",
+        "content": "FAQ: Do you serve vegetarian food? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_037",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Can I order online?",
+        "content": "FAQ: Can I order online? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_038",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have wheelchair access?",
+        "content": "FAQ: Do you have wheelchair access? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_039",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Can I cancel my reservation?",
+        "content": "FAQ: Can I cancel my reservation? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_040",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you allow pets?",
+        "content": "FAQ: Do you allow pets? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_041",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you provide takeaway?",
+        "content": "FAQ: Do you provide takeaway? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_042",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "What cuisines do you serve?",
+        "content": "FAQ: What cuisines do you serve? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_043",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have private dining?",
+        "content": "FAQ: Do you have private dining? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_044",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Is smoking allowed?",
+        "content": "FAQ: Is smoking allowed? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_045",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Where are you located?",
+        "content": "FAQ: Where are you located? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_046",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "How can I contact you?",
+        "content": "FAQ: How can I contact you? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_047",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you have kids seating?",
+        "content": "FAQ: Do you have kids seating? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_048",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "What are peak hours?",
+        "content": "FAQ: What are peak hours? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_049",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Is there free parking?",
+        "content": "FAQ: Is there free parking? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "GEN_050",
+        "category": "general",
+        "subcategory": "FAQ",
+        "title": "Do you close on holidays?",
+        "content": "FAQ: Do you close on holidays? Refer to the relevant restaurant policy or service information. Urban Spice Kitchen provides accurate information through customer support.",
+        "keywords": [
+            "faq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_001",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Chicken Wings",
+        "content": "Chicken Wings is a crispy appetizer served with signature sauce. It is priced at PKR 890. Main ingredients include chicken, flour, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "appetizer",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_002",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Mozzarella Sticks",
+        "content": "Mozzarella Sticks is a golden fried cheese sticks. It is priced at PKR 790. Main ingredients include mozzarella, breadcrumbs. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "appetizer",
+            "mozzarella"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_003",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Loaded Fries",
+        "content": "Loaded Fries is a crispy fries topped with cheese and sauce. It is priced at PKR 650. Main ingredients include potatoes, cheese. Spice level: Medium. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "appetizer",
+            "loaded"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_004",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Classic Chicken Burger",
+        "content": "Classic Chicken Burger is a crispy chicken burger in a sesame bun. It is priced at PKR 950. Main ingredients include chicken, lettuce, tomato, mayo. Spice level: Mild. This dish is not vegetarian. Common allergens: gluten, egg. Available daily during restaurant operating hours.",
+        "keywords": [
+            "burger",
+            "classic"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_005",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Zinger Burger",
+        "content": "Zinger Burger is a spicy fried chicken burger. It is priced at PKR 1090. Main ingredients include chicken, lettuce, mayo. Spice level: Hot. This dish is not vegetarian. Common allergens: gluten, egg. Available daily during restaurant operating hours.",
+        "keywords": [
+            "burger",
+            "zinger"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_006",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "BBQ Beef Burger",
+        "content": "BBQ Beef Burger is a grilled beef burger with BBQ sauce. It is priced at PKR 1250. Main ingredients include beef, cheese, onion. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "burger",
+            "bbq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_007",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Veggie Burger",
+        "content": "Veggie Burger is a vegetable patty burger. It is priced at PKR 890. Main ingredients include vegetable patty, lettuce, tomato. Spice level: Mild. Suitable for vegetarians. Common allergens: gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "burger",
+            "veggie"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_008",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Hot & Sour Soup",
+        "content": "Hot & Sour Soup is a classic Chinese soup. It is priced at PKR 650. Main ingredients include chicken, egg, vegetables. Spice level: Medium. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours.",
+        "keywords": [
+            "soup",
+            "hot"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_009",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Cream of Mushroom",
+        "content": "Cream of Mushroom is a creamy mushroom soup. It is priced at PKR 690. Main ingredients include mushroom, cream. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "soup",
+            "cream"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_010",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Caesar Salad",
+        "content": "Caesar Salad is a fresh salad with Caesar dressing. It is priced at PKR 890. Main ingredients include lettuce, croutons, parmesan. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "salad",
+            "caesar"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_011",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Grilled Chicken Salad",
+        "content": "Grilled Chicken Salad is a healthy salad with grilled chicken. It is priced at PKR 990. Main ingredients include chicken, lettuce, olive oil. Spice level: Mild. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "salad",
+            "grilled"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_012",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "Margherita Pizza",
+        "content": "Margherita Pizza is a classic Italian pizza. It is priced at PKR 1690. Main ingredients include mozzarella, tomato, basil. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pizza",
+            "margherita"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_013",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "Chicken Tikka Pizza",
+        "content": "Chicken Tikka Pizza is a pizza topped with chicken tikka. It is priced at PKR 1990. Main ingredients include chicken, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pizza",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_014",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Chicken Alfredo Pasta",
+        "content": "Chicken Alfredo Pasta is a creamy Alfredo pasta. It is priced at PKR 1450. Main ingredients include chicken, cream, parmesan. Spice level: Mild. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pasta",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_015",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Spaghetti Bolognese",
+        "content": "Spaghetti Bolognese is a Italian pasta with beef sauce. It is priced at PKR 1490. Main ingredients include beef, tomato. Spice level: Mild. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pasta",
+            "spaghetti"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_016",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Chicken Biryani",
+        "content": "Chicken Biryani is a traditional aromatic rice dish. It is priced at PKR 790. Main ingredients include chicken, rice, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "pakistani",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_017",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Beef Biryani",
+        "content": "Beef Biryani is a flavorful beef biryani. It is priced at PKR 890. Main ingredients include beef, rice. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "pakistani",
+            "beef"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_018",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Chicken Karahi",
+        "content": "Chicken Karahi is a traditional wok-cooked chicken curry. It is priced at PKR 1890. Main ingredients include chicken, tomato, ginger. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "pakistani",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_019",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Malai Boti",
+        "content": "Malai Boti is a creamy grilled chicken cubes. It is priced at PKR 1690. Main ingredients include chicken, cream. Spice level: Mild. This dish is not vegetarian. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "bbq",
+            "malai"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_020",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Chicken Tikka",
+        "content": "Chicken Tikka is a charcoal grilled chicken. It is priced at PKR 1490. Main ingredients include chicken, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "bbq",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_021",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Chicken Chow Mein",
+        "content": "Chicken Chow Mein is a stir-fried noodles with chicken. It is priced at PKR 1190. Main ingredients include noodles, chicken. Spice level: Medium. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "chinese",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_022",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Chicken Fried Rice",
+        "content": "Chicken Fried Rice is a fried rice with vegetables and chicken. It is priced at PKR 1090. Main ingredients include rice, chicken, egg. Spice level: Mild. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours.",
+        "keywords": [
+            "chinese",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_023",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Chocolate Lava Cake",
+        "content": "Chocolate Lava Cake is a warm chocolate cake with molten center. It is priced at PKR 690. Main ingredients include chocolate, flour, butter. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "dessert",
+            "chocolate"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_024",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Cheesecake",
+        "content": "Cheesecake is a creamy baked cheesecake. It is priced at PKR 750. Main ingredients include cream cheese, biscuits. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "dessert",
+            "cheesecake"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_025",
+        "category": "menu",
+        "subcategory": "Beverage",
+        "title": "Mint Margarita",
+        "content": "Mint Margarita is a refreshing mint beverage. It is priced at PKR 390. Main ingredients include mint, lemon. Spice level: Mild. Suitable for vegetarians. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "beverage",
+            "mint"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_026",
+        "category": "menu",
+        "subcategory": "Beverage",
+        "title": "Cold Coffee",
+        "content": "Cold Coffee is a iced coffee with milk. It is priced at PKR 520. Main ingredients include coffee, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "beverage",
+            "cold"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_027",
+        "category": "menu",
+        "subcategory": "Beverage",
+        "title": "Mango Smoothie",
+        "content": "Mango Smoothie is a fresh mango blended drink. It is priced at PKR 590. Main ingredients include mango, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "beverage",
+            "mango"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_028",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Onion Rings",
+        "content": "Onion Rings is a crispy battered onion rings. It is priced at PKR 590. Main ingredients include onion, flour. Spice level: Mild. Suitable for vegetarians. Common allergens: gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "appetizer",
+            "onion"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_029",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Double Beef Burger",
+        "content": "Double Beef Burger is a double beef patty burger. It is priced at PKR 1490. Main ingredients include beef, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "burger",
+            "double"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_030",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "BBQ Chicken Pizza",
+        "content": "BBQ Chicken Pizza is a BBQ flavored chicken pizza. It is priced at PKR 2090. Main ingredients include chicken, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pizza",
+            "bbq"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_031",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Mac and Cheese",
+        "content": "Mac and Cheese is a creamy macaroni with cheese. It is priced at PKR 1290. Main ingredients include macaroni, cheese. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "pasta",
+            "mac"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_032",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Kung Pao Chicken",
+        "content": "Kung Pao Chicken is a spicy chicken with vegetables. It is priced at PKR 1390. Main ingredients include chicken, peanuts. Spice level: Hot. This dish is not vegetarian. Common allergens: peanuts. Available daily during restaurant operating hours.",
+        "keywords": [
+            "chinese",
+            "kung"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_033",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Brownie with Ice Cream",
+        "content": "Brownie with Ice Cream is a chocolate brownie served with vanilla ice cream. It is priced at PKR 790. Main ingredients include chocolate, ice cream. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours.",
+        "keywords": [
+            "dessert",
+            "brownie"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_034",
+        "category": "menu",
+        "subcategory": "Beverage",
+        "title": "Cappuccino",
+        "content": "Cappuccino is a espresso with steamed milk. It is priced at PKR 520. Main ingredients include coffee, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "beverage",
+            "cappuccino"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_035",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Nihari",
+        "content": "Nihari is a slow cooked beef stew. It is priced at PKR 1690. Main ingredients include beef, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "pakistani",
+            "nihari"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_036",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Seekh Kebab",
+        "content": "Seekh Kebab is a grilled minced meat kebab. It is priced at PKR 1590. Main ingredients include beef, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "bbq",
+            "seekh"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_037",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Greek Salad",
+        "content": "Greek Salad is a fresh vegetables with feta cheese. It is priced at PKR 850. Main ingredients include feta, cucumber, tomato. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "salad",
+            "greek"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_038",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Chicken Corn Soup",
+        "content": "Chicken Corn Soup is a light chicken and corn soup. It is priced at PKR 650. Main ingredients include chicken, corn, egg. Spice level: Mild. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours.",
+        "keywords": [
+            "soup",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_039",
+        "category": "menu",
+        "subcategory": "Beverage",
+        "title": "Fresh Orange Juice",
+        "content": "Fresh Orange Juice is a freshly squeezed orange juice. It is priced at PKR 490. Main ingredients include orange. Spice level: Mild. Suitable for vegetarians. Common allergens: . Available daily during restaurant operating hours.",
+        "keywords": [
+            "beverage",
+            "fresh"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_040",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Gulab Jamun",
+        "content": "Gulab Jamun is a traditional sweet dessert. It is priced at PKR 450. Main ingredients include milk solids, syrup. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours.",
+        "keywords": [
+            "dessert",
+            "gulab"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_041",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "Pepperoni Pizza",
+        "content": "Pepperoni Pizza is a classic pizza topped with pepperoni and mozzarella. Price: PKR 2190. Ingredients: pepperoni, cheese. Spice level: Mild. Non-vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "pizza",
+            "pepperoni"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_042",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "Veggie Pizza",
+        "content": "Veggie Pizza is loaded with fresh vegetables. Price: PKR 1790. Ingredients: capsicum, olive, cheese. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "pizza",
+            "veggie"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_043",
+        "category": "menu",
+        "subcategory": "Pizza",
+        "title": "Four Cheese Pizza",
+        "content": "Four Cheese Pizza is made with four premium cheeses. Price: PKR 2290. Ingredients: mozzarella, cheddar, parmesan, feta. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "pizza",
+            "four"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_044",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Beef Bihari Boti",
+        "content": "Beef Bihari Boti is marinated beef cubes grilled over charcoal. Price: PKR 1890. Ingredients: beef, spices. Spice level: Medium. Non-vegetarian. Allergens: None identified. Available daily.",
+        "keywords": [
+            "bbq",
+            "beef"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_045",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Reshmi Kebab",
+        "content": "Reshmi Kebab is soft chicken kebabs with cream. Price: PKR 1690. Ingredients: chicken, cream. Spice level: Mild. Non-vegetarian. Allergens: dairy. Available daily.",
+        "keywords": [
+            "bbq",
+            "reshmi"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_046",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Mutton Karahi",
+        "content": "Mutton Karahi is traditional mutton karahi. Price: PKR 2490. Ingredients: mutton, tomato. Spice level: Medium. Non-vegetarian. Allergens: None identified. Available daily.",
+        "keywords": [
+            "pakistani",
+            "mutton"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_047",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Chicken Handi",
+        "content": "Chicken Handi is creamy chicken handi. Price: PKR 1990. Ingredients: chicken, cream. Spice level: Mild. Non-vegetarian. Allergens: dairy. Available daily.",
+        "keywords": [
+            "pakistani",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_048",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Beef Chili Dry",
+        "content": "Beef Chili Dry is spicy beef with peppers. Price: PKR 1490. Ingredients: beef, capsicum. Spice level: Hot. Non-vegetarian. Allergens: None identified. Available daily.",
+        "keywords": [
+            "chinese",
+            "beef"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_049",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Schezwan Noodles",
+        "content": "Schezwan Noodles is noodles in spicy schezwan sauce. Price: PKR 1290. Ingredients: noodles, vegetables. Spice level: Hot. Vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "chinese",
+            "schezwan"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_050",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Sweet and Sour Chicken",
+        "content": "Sweet and Sour Chicken is crispy chicken in sweet and sour sauce. Price: PKR 1390. Ingredients: chicken, pineapple. Spice level: Mild. Non-vegetarian. Allergens: None identified. Available daily.",
+        "keywords": [
+            "chinese",
+            "sweet"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_051",
+        "category": "menu",
+        "subcategory": "Seafood",
+        "title": "Grilled Fish",
+        "content": "Grilled Fish is grilled fish fillet with herbs. Price: PKR 2190. Ingredients: fish, herbs. Spice level: Mild. Non-vegetarian. Allergens: fish. Available daily.",
+        "keywords": [
+            "seafood",
+            "grilled"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_052",
+        "category": "menu",
+        "subcategory": "Seafood",
+        "title": "Fish and Chips",
+        "content": "Fish and Chips is fried fish served with fries. Price: PKR 1990. Ingredients: fish, potato. Spice level: Mild. Non-vegetarian. Allergens: fish, gluten. Available daily.",
+        "keywords": [
+            "seafood",
+            "fish"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_053",
+        "category": "menu",
+        "subcategory": "Sandwich",
+        "title": "Club Sandwich",
+        "content": "Club Sandwich is triple-layer chicken sandwich. Price: PKR 990. Ingredients: chicken, bread. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "sandwich",
+            "club"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_054",
+        "category": "menu",
+        "subcategory": "Sandwich",
+        "title": "Grilled Cheese Sandwich",
+        "content": "Grilled Cheese Sandwich is toasted sandwich with cheese. Price: PKR 790. Ingredients: bread, cheese. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "sandwich",
+            "grilled"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_055",
+        "category": "menu",
+        "subcategory": "Wrap",
+        "title": "Chicken Wrap",
+        "content": "Chicken Wrap is grilled chicken wrapped in tortilla. Price: PKR 890. Ingredients: chicken, tortilla. Spice level: Medium. Non-vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "wrap",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_056",
+        "category": "menu",
+        "subcategory": "Wrap",
+        "title": "Falafel Wrap",
+        "content": "Falafel Wrap is crispy falafel with vegetables. Price: PKR 850. Ingredients: falafel, tortilla. Spice level: Mild. Vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "wrap",
+            "falafel"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_057",
+        "category": "menu",
+        "subcategory": "Kids",
+        "title": "Kids Chicken Nuggets",
+        "content": "Kids Chicken Nuggets is crispy nuggets served with fries. Price: PKR 690. Ingredients: chicken. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "kids",
+            "kids"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_058",
+        "category": "menu",
+        "subcategory": "Kids",
+        "title": "Mini Cheese Pizza",
+        "content": "Mini Cheese Pizza is small cheese pizza. Price: PKR 790. Ingredients: cheese, dough. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "kids",
+            "mini"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_059",
+        "category": "menu",
+        "subcategory": "Breakfast",
+        "title": "Omelette Breakfast",
+        "content": "Omelette Breakfast is omelette with toast. Price: PKR 750. Ingredients: egg, bread. Spice level: Mild. Vegetarian. Allergens: egg, gluten. Available daily.",
+        "keywords": [
+            "breakfast",
+            "omelette"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_060",
+        "category": "menu",
+        "subcategory": "Breakfast",
+        "title": "Pancake Stack",
+        "content": "Pancake Stack is fluffy pancakes with syrup. Price: PKR 850. Ingredients: flour, milk. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "breakfast",
+            "pancake"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_061",
+        "category": "menu",
+        "subcategory": "Combo",
+        "title": "Burger Combo",
+        "content": "Burger Combo is classic chicken burger with fries and drink. Price: PKR 1390. Ingredients: chicken, potato. Spice level: Mild. Non-vegetarian. Allergens: gluten. Available daily.",
+        "keywords": [
+            "combo",
+            "burger"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_062",
+        "category": "menu",
+        "subcategory": "Combo",
+        "title": "Pizza Combo",
+        "content": "Pizza Combo is medium pizza with drink. Price: PKR 2490. Ingredients: pizza, drink. Spice level: Mild. Non-vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "combo",
+            "pizza"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_063",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Strawberry Milkshake",
+        "content": "Strawberry Milkshake is creamy strawberry shake. Price: PKR 650. Ingredients: milk, strawberry. Spice level: Mild. Vegetarian. Allergens: dairy. Available daily.",
+        "keywords": [
+            "drink",
+            "strawberry"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_064",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Iced Latte",
+        "content": "Iced Latte is espresso with chilled milk. Price: PKR 590. Ingredients: coffee, milk. Spice level: Mild. Vegetarian. Allergens: dairy. Available daily.",
+        "keywords": [
+            "drink",
+            "iced"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_065",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Tiramisu",
+        "content": "Tiramisu is Italian coffee-flavored dessert. Price: PKR 850. Ingredients: coffee, cream. Spice level: Mild. Vegetarian. Allergens: dairy, gluten. Available daily.",
+        "keywords": [
+            "dessert",
+            "tiramisu"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_066",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Garlic Bread",
+        "content": "Garlic Bread is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "garlic"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_067",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Cheese Fries",
+        "content": "Cheese Fries is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "cheese"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_068",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Spring Rolls",
+        "content": "Spring Rolls is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "spring"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_069",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Dynamite Shrimp",
+        "content": "Dynamite Shrimp is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "dynamite"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_070",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Stuffed Mushrooms",
+        "content": "Stuffed Mushrooms is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "stuffed"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_071",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Nachos",
+        "content": "Nachos is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "nachos"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_072",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Chicken Nuggets",
+        "content": "Chicken Nuggets is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_073",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Onion Rings",
+        "content": "Onion Rings is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "onion"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_074",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Mozzarella Bites",
+        "content": "Mozzarella Bites is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "mozzarella"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_075",
+        "category": "menu",
+        "subcategory": "Appetizer",
+        "title": "Potato Wedges",
+        "content": "Potato Wedges is one of Urban Spice Kitchen's appetizer offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "appetizer",
+            "potato"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_076",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Tomato Soup",
+        "content": "Tomato Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "tomato"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_077",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Vegetable Soup",
+        "content": "Vegetable Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "vegetable"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_078",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Thai Soup",
+        "content": "Thai Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "thai"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_079",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Lentil Soup",
+        "content": "Lentil Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "lentil"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_080",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Seafood Soup",
+        "content": "Seafood Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "seafood"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_081",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Minestrone",
+        "content": "Minestrone is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "minestrone"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_082",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Pumpkin Soup",
+        "content": "Pumpkin Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "pumpkin"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_083",
+        "category": "menu",
+        "subcategory": "Soup",
+        "title": "Broccoli Soup",
+        "content": "Broccoli Soup is one of Urban Spice Kitchen's soup offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "soup",
+            "broccoli"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_084",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Garden Salad",
+        "content": "Garden Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "garden"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_085",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Russian Salad",
+        "content": "Russian Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "russian"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_086",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Coleslaw",
+        "content": "Coleslaw is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "coleslaw"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_087",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Quinoa Salad",
+        "content": "Quinoa Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "quinoa"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_088",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Pasta Salad",
+        "content": "Pasta Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "pasta"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_089",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Fruit Salad",
+        "content": "Fruit Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "fruit"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_090",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Avocado Salad",
+        "content": "Avocado Salad is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "avocado"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_091",
+        "category": "menu",
+        "subcategory": "Salad",
+        "title": "Chicken Caesar Deluxe",
+        "content": "Chicken Caesar Deluxe is one of Urban Spice Kitchen's salad offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "salad",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_092",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Mushroom Burger",
+        "content": "Mushroom Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "mushroom"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_093",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Jalapeno Burger",
+        "content": "Jalapeno Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "jalapeno"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_094",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Cheese Lover Burger",
+        "content": "Cheese Lover Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "cheese"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_095",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Grilled Chicken Burger",
+        "content": "Grilled Chicken Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "grilled"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_096",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Double Zinger",
+        "content": "Double Zinger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "double"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_097",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Smoky BBQ Burger",
+        "content": "Smoky BBQ Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "smoky"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_098",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Spicy Crunch Burger",
+        "content": "Spicy Crunch Burger is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "spicy"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_099",
+        "category": "menu",
+        "subcategory": "Burger",
+        "title": "Beef Deluxe",
+        "content": "Beef Deluxe is one of Urban Spice Kitchen's burger offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "burger",
+            "beef"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_100",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Pesto Pasta",
+        "content": "Pesto Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "pesto"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_101",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Creamy Mushroom Pasta",
+        "content": "Creamy Mushroom Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "creamy"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_102",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Arrabbiata Pasta",
+        "content": "Arrabbiata Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "arrabbiata"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_103",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Seafood Pasta",
+        "content": "Seafood Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "seafood"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_104",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Lasagna",
+        "content": "Lasagna is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "lasagna"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_105",
+        "category": "menu",
+        "subcategory": "Pasta",
+        "title": "Spinach Pasta",
+        "content": "Spinach Pasta is one of Urban Spice Kitchen's pasta offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pasta",
+            "spinach"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_106",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Haleem",
+        "content": "Haleem is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "haleem"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_107",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Chicken Qorma",
+        "content": "Chicken Qorma is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_108",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Mutton Qorma",
+        "content": "Mutton Qorma is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "mutton"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_109",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Daal Makhni",
+        "content": "Daal Makhni is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "daal"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_110",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Mix Vegetables",
+        "content": "Mix Vegetables is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "mix"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_111",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "White Karahi",
+        "content": "White Karahi is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "white"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_112",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Paya",
+        "content": "Paya is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "paya"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_113",
+        "category": "menu",
+        "subcategory": "Pakistani",
+        "title": "Chapli Kebab",
+        "content": "Chapli Kebab is one of Urban Spice Kitchen's pakistani offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "pakistani",
+            "chapli"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_114",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Chicken Seekh Kebab",
+        "content": "Chicken Seekh Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_115",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Beef Seekh Kebab",
+        "content": "Beef Seekh Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "beef"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_116",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Chicken Boti",
+        "content": "Chicken Boti is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_117",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Mutton Chops",
+        "content": "Mutton Chops is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "mutton"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_118",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Fish Tikka",
+        "content": "Fish Tikka is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "fish"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_119",
+        "category": "menu",
+        "subcategory": "BBQ",
+        "title": "Chicken Cheese Kebab",
+        "content": "Chicken Cheese Kebab is one of Urban Spice Kitchen's bbq offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "bbq",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_120",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Vegetable Fried Rice",
+        "content": "Vegetable Fried Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "vegetable"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_121",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Egg Fried Rice",
+        "content": "Egg Fried Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "egg"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_122",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Chicken Shashlik",
+        "content": "Chicken Shashlik is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_123",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Garlic Chicken",
+        "content": "Garlic Chicken is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "garlic"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_124",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Black Pepper Beef",
+        "content": "Black Pepper Beef is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "black"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_125",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Chicken Manchurian",
+        "content": "Chicken Manchurian is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_126",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Chicken Spring Noodles",
+        "content": "Chicken Spring Noodles is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "chicken"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_127",
+        "category": "menu",
+        "subcategory": "Chinese",
+        "title": "Szechuan Rice",
+        "content": "Szechuan Rice is one of Urban Spice Kitchen's chinese offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "chinese",
+            "szechuan"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_128",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Apple Pie",
+        "content": "Apple Pie is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "apple"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_129",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Carrot Cake",
+        "content": "Carrot Cake is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "carrot"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_130",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Ice Cream Sundae",
+        "content": "Ice Cream Sundae is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "ice"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_131",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Kheer",
+        "content": "Kheer is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "kheer"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_132",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Molten Brownie",
+        "content": "Molten Brownie is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "molten"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_133",
+        "category": "menu",
+        "subcategory": "Dessert",
+        "title": "Red Velvet Cake",
+        "content": "Red Velvet Cake is one of Urban Spice Kitchen's dessert offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "dessert",
+            "red"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_134",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Espresso",
+        "content": "Espresso is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "espresso"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_135",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Latte",
+        "content": "Latte is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "latte"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_136",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Green Tea",
+        "content": "Green Tea is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "green"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_137",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Lemon Mint",
+        "content": "Lemon Mint is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "lemon"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_138",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Mango Juice",
+        "content": "Mango Juice is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "mango"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_139",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Orange Juice",
+        "content": "Orange Juice is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "orange"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_140",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Chocolate Shake",
+        "content": "Chocolate Shake is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "chocolate"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_141",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Vanilla Milkshake",
+        "content": "Vanilla Milkshake is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "vanilla"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_142",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Iced Tea",
+        "content": "Iced Tea is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "iced"
+        ],
+        "search_priority": 1
+    },
+    {
+        "id": "MENU_143",
+        "category": "menu",
+        "subcategory": "Drink",
+        "title": "Fresh Lime",
+        "content": "Fresh Lime is one of Urban Spice Kitchen's drink offerings. It is prepared with fresh ingredients following the restaurant's quality standards. Customers may ask staff about ingredients, allergens, spice customization and daily availability before ordering.",
+        "keywords": [
+            "drink",
+            "fresh"
+        ],
+        "search_priority": 1
+    }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "MENU_001",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Chicken Wings",
+    "keywords": [
+      "appetizer",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Wings is a crispy appetizer served with signature sauce. It is priced at PKR 890. Main ingredients include chicken, flour, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_002",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Mozzarella Sticks",
+    "keywords": [
+      "appetizer",
+      "mozzarella"
+    ],
+    "search_priority": 1,
+    "content": "Mozzarella Sticks is a golden fried cheese sticks. It is priced at PKR 790. Main ingredients include mozzarella, breadcrumbs. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_003",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Loaded Fries",
+    "keywords": [
+      "appetizer",
+      "loaded"
+    ],
+    "search_priority": 1,
+    "content": "Loaded Fries is a crispy fries topped with cheese and sauce. It is priced at PKR 650. Main ingredients include potatoes, cheese. Spice level: Medium. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_004",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Classic Chicken Burger",
+    "keywords": [
+      "burger",
+      "classic"
+    ],
+    "search_priority": 1,
+    "content": "Classic Chicken Burger is a crispy chicken burger in a sesame bun. It is priced at PKR 950. Main ingredients include chicken, lettuce, tomato, mayo. Spice level: Mild. This dish is not vegetarian. Common allergens: gluten, egg. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_005",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Zinger Burger",
+    "keywords": [
+      "burger",
+      "zinger"
+    ],
+    "search_priority": 1,
+    "content": "Zinger Burger is a spicy fried chicken burger. It is priced at PKR 1090. Main ingredients include chicken, lettuce, mayo. Spice level: Hot. This dish is not vegetarian. Common allergens: gluten, egg. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_006",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "BBQ Beef Burger",
+    "keywords": [
+      "burger",
+      "bbq"
+    ],
+    "search_priority": 1,
+    "content": "BBQ Beef Burger is a grilled beef burger with BBQ sauce. It is priced at PKR 1250. Main ingredients include beef, cheese, onion. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_007",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Veggie Burger",
+    "keywords": [
+      "burger",
+      "veggie"
+    ],
+    "search_priority": 1,
+    "content": "Veggie Burger is a vegetable patty burger. It is priced at PKR 890. Main ingredients include vegetable patty, lettuce, tomato. Spice level: Mild. Suitable for vegetarians. Common allergens: gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_008",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Hot & Sour Soup",
+    "keywords": [
+      "soup",
+      "hot"
+    ],
+    "search_priority": 1,
+    "content": "Hot & Sour Soup is a classic Chinese soup. It is priced at PKR 650. Main ingredients include chicken, egg, vegetables. Spice level: Medium. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_009",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Cream of Mushroom",
+    "keywords": [
+      "soup",
+      "cream"
+    ],
+    "search_priority": 1,
+    "content": "Cream of Mushroom is a creamy mushroom soup. It is priced at PKR 690. Main ingredients include mushroom, cream. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_010",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Caesar Salad",
+    "keywords": [
+      "salad",
+      "caesar"
+    ],
+    "search_priority": 1,
+    "content": "Caesar Salad is a fresh salad with Caesar dressing. It is priced at PKR 890. Main ingredients include lettuce, croutons, parmesan. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_011",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Grilled Chicken Salad",
+    "keywords": [
+      "salad",
+      "grilled"
+    ],
+    "search_priority": 1,
+    "content": "Grilled Chicken Salad is a healthy salad with grilled chicken. It is priced at PKR 990. Main ingredients include chicken, lettuce, olive oil. Spice level: Mild. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_012",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "Margherita Pizza",
+    "keywords": [
+      "pizza",
+      "margherita"
+    ],
+    "search_priority": 1,
+    "content": "Margherita Pizza is a classic Italian pizza. It is priced at PKR 1690. Main ingredients include mozzarella, tomato, basil. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_013",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "Chicken Tikka Pizza",
+    "keywords": [
+      "pizza",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Tikka Pizza is a pizza topped with chicken tikka. It is priced at PKR 1990. Main ingredients include chicken, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_014",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Chicken Alfredo Pasta",
+    "keywords": [
+      "pasta",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Alfredo Pasta is a creamy Alfredo pasta. It is priced at PKR 1450. Main ingredients include chicken, cream, parmesan. Spice level: Mild. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_015",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Spaghetti Bolognese",
+    "keywords": [
+      "pasta",
+      "spaghetti"
+    ],
+    "search_priority": 1,
+    "content": "Spaghetti Bolognese is a Italian pasta with beef sauce. It is priced at PKR 1490. Main ingredients include beef, tomato. Spice level: Mild. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_016",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Chicken Biryani",
+    "keywords": [
+      "pakistani",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Biryani is a traditional aromatic rice dish. It is priced at PKR 790. Main ingredients include chicken, rice, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_017",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Beef Biryani",
+    "keywords": [
+      "pakistani",
+      "beef"
+    ],
+    "search_priority": 1,
+    "content": "Beef Biryani is a flavorful beef biryani. It is priced at PKR 890. Main ingredients include beef, rice. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_018",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Chicken Karahi",
+    "keywords": [
+      "pakistani",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Karahi is a traditional wok-cooked chicken curry. It is priced at PKR 1890. Main ingredients include chicken, tomato, ginger. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_019",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Malai Boti",
+    "keywords": [
+      "bbq",
+      "malai"
+    ],
+    "search_priority": 1,
+    "content": "Malai Boti is a creamy grilled chicken cubes. It is priced at PKR 1690. Main ingredients include chicken, cream. Spice level: Mild. This dish is not vegetarian. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_020",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Chicken Tikka",
+    "keywords": [
+      "bbq",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Tikka is a charcoal grilled chicken. It is priced at PKR 1490. Main ingredients include chicken, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_021",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Chicken Chow Mein",
+    "keywords": [
+      "chinese",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Chow Mein is a stir-fried noodles with chicken. It is priced at PKR 1190. Main ingredients include noodles, chicken. Spice level: Medium. This dish is not vegetarian. Common allergens: gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_022",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Chicken Fried Rice",
+    "keywords": [
+      "chinese",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Fried Rice is a fried rice with vegetables and chicken. It is priced at PKR 1090. Main ingredients include rice, chicken, egg. Spice level: Mild. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_023",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Chocolate Lava Cake",
+    "keywords": [
+      "dessert",
+      "chocolate"
+    ],
+    "search_priority": 1,
+    "content": "Chocolate Lava Cake is a warm chocolate cake with molten center. It is priced at PKR 690. Main ingredients include chocolate, flour, butter. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_024",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Cheesecake",
+    "keywords": [
+      "dessert",
+      "cheesecake"
+    ],
+    "search_priority": 1,
+    "content": "Cheesecake is a creamy baked cheesecake. It is priced at PKR 750. Main ingredients include cream cheese, biscuits. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_025",
+    "category": "menu",
+    "subcategory": "Beverage",
+    "title": "Mint Margarita",
+    "keywords": [
+      "beverage",
+      "mint"
+    ],
+    "search_priority": 1,
+    "content": "Mint Margarita is a refreshing mint beverage. It is priced at PKR 390. Main ingredients include mint, lemon. Spice level: Mild. Suitable for vegetarians. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_026",
+    "category": "menu",
+    "subcategory": "Beverage",
+    "title": "Cold Coffee",
+    "keywords": [
+      "beverage",
+      "cold"
+    ],
+    "search_priority": 1,
+    "content": "Cold Coffee is a iced coffee with milk. It is priced at PKR 520. Main ingredients include coffee, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_027",
+    "category": "menu",
+    "subcategory": "Beverage",
+    "title": "Mango Smoothie",
+    "keywords": [
+      "beverage",
+      "mango"
+    ],
+    "search_priority": 1,
+    "content": "Mango Smoothie is a fresh mango blended drink. It is priced at PKR 590. Main ingredients include mango, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_028",
+    "category": "menu",
+    "subcategory": "Appetizer",
+    "title": "Onion Rings",
+    "keywords": [
+      "appetizer",
+      "onion"
+    ],
+    "search_priority": 1,
+    "content": "Onion Rings is a crispy battered onion rings. It is priced at PKR 590. Main ingredients include onion, flour. Spice level: Mild. Suitable for vegetarians. Common allergens: gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_029",
+    "category": "menu",
+    "subcategory": "Burger",
+    "title": "Double Beef Burger",
+    "keywords": [
+      "burger",
+      "double"
+    ],
+    "search_priority": 1,
+    "content": "Double Beef Burger is a double beef patty burger. It is priced at PKR 1490. Main ingredients include beef, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_030",
+    "category": "menu",
+    "subcategory": "Pizza",
+    "title": "BBQ Chicken Pizza",
+    "keywords": [
+      "pizza",
+      "bbq"
+    ],
+    "search_priority": 1,
+    "content": "BBQ Chicken Pizza is a BBQ flavored chicken pizza. It is priced at PKR 2090. Main ingredients include chicken, cheese. Spice level: Medium. This dish is not vegetarian. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_031",
+    "category": "menu",
+    "subcategory": "Pasta",
+    "title": "Mac and Cheese",
+    "keywords": [
+      "pasta",
+      "mac"
+    ],
+    "search_priority": 1,
+    "content": "Mac and Cheese is a creamy macaroni with cheese. It is priced at PKR 1290. Main ingredients include macaroni, cheese. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_032",
+    "category": "menu",
+    "subcategory": "Chinese",
+    "title": "Kung Pao Chicken",
+    "keywords": [
+      "chinese",
+      "kung"
+    ],
+    "search_priority": 1,
+    "content": "Kung Pao Chicken is a spicy chicken with vegetables. It is priced at PKR 1390. Main ingredients include chicken, peanuts. Spice level: Hot. This dish is not vegetarian. Common allergens: peanuts. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_033",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Brownie with Ice Cream",
+    "keywords": [
+      "dessert",
+      "brownie"
+    ],
+    "search_priority": 1,
+    "content": "Brownie with Ice Cream is a chocolate brownie served with vanilla ice cream. It is priced at PKR 790. Main ingredients include chocolate, ice cream. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy, gluten. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_034",
+    "category": "menu",
+    "subcategory": "Beverage",
+    "title": "Cappuccino",
+    "keywords": [
+      "beverage",
+      "cappuccino"
+    ],
+    "search_priority": 1,
+    "content": "Cappuccino is a espresso with steamed milk. It is priced at PKR 520. Main ingredients include coffee, milk. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_035",
+    "category": "menu",
+    "subcategory": "Pakistani",
+    "title": "Nihari",
+    "keywords": [
+      "pakistani",
+      "nihari"
+    ],
+    "search_priority": 1,
+    "content": "Nihari is a slow cooked beef stew. It is priced at PKR 1690. Main ingredients include beef, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_036",
+    "category": "menu",
+    "subcategory": "BBQ",
+    "title": "Seekh Kebab",
+    "keywords": [
+      "bbq",
+      "seekh"
+    ],
+    "search_priority": 1,
+    "content": "Seekh Kebab is a grilled minced meat kebab. It is priced at PKR 1590. Main ingredients include beef, spices. Spice level: Medium. This dish is not vegetarian. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_037",
+    "category": "menu",
+    "subcategory": "Salad",
+    "title": "Greek Salad",
+    "keywords": [
+      "salad",
+      "greek"
+    ],
+    "search_priority": 1,
+    "content": "Greek Salad is a fresh vegetables with feta cheese. It is priced at PKR 850. Main ingredients include feta, cucumber, tomato. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_038",
+    "category": "menu",
+    "subcategory": "Soup",
+    "title": "Chicken Corn Soup",
+    "keywords": [
+      "soup",
+      "chicken"
+    ],
+    "search_priority": 1,
+    "content": "Chicken Corn Soup is a light chicken and corn soup. It is priced at PKR 650. Main ingredients include chicken, corn, egg. Spice level: Mild. This dish is not vegetarian. Common allergens: egg. Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_039",
+    "category": "menu",
+    "subcategory": "Beverage",
+    "title": "Fresh Orange Juice",
+    "keywords": [
+      "beverage",
+      "fresh"
+    ],
+    "search_priority": 1,
+    "content": "Fresh Orange Juice is a freshly squeezed orange juice. It is priced at PKR 490. Main ingredients include orange. Spice level: Mild. Suitable for vegetarians. Common allergens: . Available daily during restaurant operating hours."
+  },
+  {
+    "id": "MENU_040",
+    "category": "menu",
+    "subcategory": "Dessert",
+    "title": "Gulab Jamun",
+    "keywords": [
+      "dessert",
+      "gulab"
+    ],
+    "search_priority": 1,
+    "content": "Gulab Jamun is a traditional sweet dessert. It is priced at PKR 450. Main ingredients include milk solids, syrup. Spice level: Mild. Suitable for vegetarians. Common allergens: dairy. Available daily during restaurant operating hours."
+  }
+]
